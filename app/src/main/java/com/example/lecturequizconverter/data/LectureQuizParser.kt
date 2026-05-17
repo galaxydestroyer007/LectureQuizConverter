@@ -1,12 +1,13 @@
 package com.example.lecturequizconverter.data
 
 object LectureQuizParser {
-    fun parse(response: String): LectureQuizResult {
+    fun parse(content: String, response: String): LectureQuizResult {
         val summaryText = sectionBetween(response, "SUMMARY", "KEY POINTS")
         val keyPointsText = sectionBetween(response, "KEY POINTS", "QUIZ")
         val quizText = sectionAfter(response, "QUIZ")
 
         return LectureQuizResult(
+            content = content,
             summary = parseBullets(summaryText),
             keyPoints = parseBullets(keyPointsText),
             quiz = parseQuiz(quizText),
@@ -74,11 +75,33 @@ object LectureQuizParser {
                 ?.trim()
                 .orEmpty()
 
-            if (question.isBlank() || options.isEmpty()) {
+            val correctAnswer = normalizeCorrectAnswer(answer, options)
+
+            if (question.isBlank() || options.isEmpty() || correctAnswer.isBlank()) {
                 null
             } else {
-                QuizQuestion(question, options, answer)
+                QuizQuestion(question, options, correctAnswer = correctAnswer)
             }
         }
+    }
+
+    private fun normalizeCorrectAnswer(answer: String, options: List<String>): String {
+        if (answer.isBlank()) return ""
+
+        val normalizedAnswer = answer.trim()
+        val matchingOption = options.firstOrNull { option ->
+            option.equals(normalizedAnswer, ignoreCase = true) ||
+                option.startsWith(normalizedAnswer, ignoreCase = true)
+        }
+
+        if (matchingOption != null) return matchingOption
+
+        val answerLabel = normalizedAnswer.firstOrNull()?.uppercaseChar()?.toString().orEmpty()
+        if (answerLabel.isBlank()) return normalizedAnswer
+
+        return options.firstOrNull { option ->
+            option.trim().startsWith("$answerLabel)", ignoreCase = true) ||
+                option.trim().startsWith("$answerLabel.", ignoreCase = true)
+        } ?: normalizedAnswer
     }
 }

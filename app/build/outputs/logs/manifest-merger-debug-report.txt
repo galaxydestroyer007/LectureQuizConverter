@@ -4,6 +4,13 @@ ADDED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizco
 INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml:2:1-23:12
 INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml:2:1-23:12
 INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml:2:1-23:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\e69a30624e350b5365ff156a44333858\transformed\room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\652eb46a0ea8d73af70dc3151799f79c\transformed\navigation-common-2.7.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\94f22a4a1652d5cc5df13dfde8f2baaa\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\122c9e37c94bb45e30ace78f075fd3ff\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\0081fc1db5f633fb17298f634f5587aa\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\d9f3fb86177aec5f60c86f2c564612c6\transformed\navigation-compose-2.7.5\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\Sriram\.gradle\caches\transforms-3\280b89a4d64ffddfbc411cbb93ddc07e\transformed\material3-1.1.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\364abd4e45713d2f29cdc944a47de978\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\41da9616618d3e334a858db3bb7e6c8a\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
@@ -30,7 +37,6 @@ MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Sriram\.gradle
 MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\3ffbf5d9cc7129494f7fc6a0b5ca58d6\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Sriram\.gradle\caches\transforms-3\f4a594c59bcdec9dbaf2f34027efb2fd\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Sriram\.gradle\caches\transforms-3\0b55a9d96f64d0dc2fabf56dd6cc16cd\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\f5627e78a847751e74dab6cf718706b4\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\be631a5d1ea2832205cc96ca2fa28806\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Sriram\.gradle\caches\transforms-3\37c93f824f4b723c68fc01692a702afa\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
 MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Sriram\.gradle\caches\transforms-3\3975da57c089fcf4002f1bc6ba8c4cec\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
@@ -39,13 +45,16 @@ MERGED from [androidx.core:core:1.12.0] C:\Users\Sriram\.gradle\caches\transform
 MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\3cb69a11fef561b54e23b331181fe039\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\67cd71962faec8a8f9d908b24db209ed\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\3626378a6ae22eff7b10181cc4134686\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\f5627e78a847751e74dab6cf718706b4\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\168cda2d38e8706f15af8d99fe023056\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\2384598e9bd8fb99940351c6294924d9\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\4a7d00073deb8e7d658571d90a0fb8cf\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Sriram\.gradle\caches\transforms-3\bb6896c0a155b6854028b1e7a7ca0a1a\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Sriram\.gradle\caches\transforms-3\312690b18f99fd06217743dee39ffd27\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Sriram\.gradle\caches\transforms-3\91114efd43b3626b68fc39325cabc613\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Sriram\.gradle\caches\transforms-3\eab0c2181a799b1ab26cf14e7d4d3da9\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Sriram\.gradle\caches\transforms-3\8799a9309061b7bdd490cee70cc5331e\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Sriram\.gradle\caches\transforms-3\de903ea69930e2cd1cec89a7c046184f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
-MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Sriram\.gradle\caches\transforms-3\eab0c2181a799b1ab26cf14e7d4d3da9\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Sriram\.gradle\caches\transforms-3\6f6664ef7d9272f9ecff2c30e1249d51\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Sriram\.gradle\caches\transforms-3\0d2c5eac3751462b720a4fdec745a5b2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Sriram\.gradle\caches\transforms-3\349718c988d7e0aa7e11038cd449c6cb\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
@@ -64,6 +73,8 @@ ADDED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizco
 application
 ADDED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml:6:5-21:19
 INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml:6:5-21:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\6b275c7f0c0bf46ca92004dbee158335\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\6b275c7f0c0bf46ca92004dbee158335\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\0864e2536902f00f08ce486767127571\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
@@ -114,6 +125,20 @@ uses-sdk
 INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml
 INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\e69a30624e350b5365ff156a44333858\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\e69a30624e350b5365ff156a44333858\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\652eb46a0ea8d73af70dc3151799f79c\transformed\navigation-common-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\652eb46a0ea8d73af70dc3151799f79c\transformed\navigation-common-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\94f22a4a1652d5cc5df13dfde8f2baaa\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\94f22a4a1652d5cc5df13dfde8f2baaa\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\122c9e37c94bb45e30ace78f075fd3ff\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\122c9e37c94bb45e30ace78f075fd3ff\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\0081fc1db5f633fb17298f634f5587aa\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\0081fc1db5f633fb17298f634f5587aa\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\d9f3fb86177aec5f60c86f2c564612c6\transformed\navigation-compose-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\Sriram\.gradle\caches\transforms-3\d9f3fb86177aec5f60c86f2c564612c6\transformed\navigation-compose-2.7.5\AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\Sriram\.gradle\caches\transforms-3\280b89a4d64ffddfbc411cbb93ddc07e\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\Sriram\.gradle\caches\transforms-3\280b89a4d64ffddfbc411cbb93ddc07e\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\364abd4e45713d2f29cdc944a47de978\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
@@ -166,8 +191,6 @@ MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Sriram\.gradle\c
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Sriram\.gradle\caches\transforms-3\f4a594c59bcdec9dbaf2f34027efb2fd\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Sriram\.gradle\caches\transforms-3\0b55a9d96f64d0dc2fabf56dd6cc16cd\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Sriram\.gradle\caches\transforms-3\0b55a9d96f64d0dc2fabf56dd6cc16cd\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\f5627e78a847751e74dab6cf718706b4\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\f5627e78a847751e74dab6cf718706b4\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\be631a5d1ea2832205cc96ca2fa28806\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\be631a5d1ea2832205cc96ca2fa28806\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Sriram\.gradle\caches\transforms-3\37c93f824f4b723c68fc01692a702afa\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
@@ -184,20 +207,26 @@ MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Sriram\.grad
 MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\67cd71962faec8a8f9d908b24db209ed\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\3626378a6ae22eff7b10181cc4134686\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\3626378a6ae22eff7b10181cc4134686\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\f5627e78a847751e74dab6cf718706b4\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\f5627e78a847751e74dab6cf718706b4\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\168cda2d38e8706f15af8d99fe023056\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\Sriram\.gradle\caches\transforms-3\168cda2d38e8706f15af8d99fe023056\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\2384598e9bd8fb99940351c6294924d9\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\2384598e9bd8fb99940351c6294924d9\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\4a7d00073deb8e7d658571d90a0fb8cf\transformed\runtime-release\AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\4a7d00073deb8e7d658571d90a0fb8cf\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Sriram\.gradle\caches\transforms-3\bb6896c0a155b6854028b1e7a7ca0a1a\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Sriram\.gradle\caches\transforms-3\bb6896c0a155b6854028b1e7a7ca0a1a\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Sriram\.gradle\caches\transforms-3\312690b18f99fd06217743dee39ffd27\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Sriram\.gradle\caches\transforms-3\312690b18f99fd06217743dee39ffd27\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Sriram\.gradle\caches\transforms-3\91114efd43b3626b68fc39325cabc613\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Sriram\.gradle\caches\transforms-3\91114efd43b3626b68fc39325cabc613\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Sriram\.gradle\caches\transforms-3\eab0c2181a799b1ab26cf14e7d4d3da9\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Sriram\.gradle\caches\transforms-3\eab0c2181a799b1ab26cf14e7d4d3da9\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Sriram\.gradle\caches\transforms-3\8799a9309061b7bdd490cee70cc5331e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Sriram\.gradle\caches\transforms-3\8799a9309061b7bdd490cee70cc5331e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Sriram\.gradle\caches\transforms-3\de903ea69930e2cd1cec89a7c046184f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Sriram\.gradle\caches\transforms-3\de903ea69930e2cd1cec89a7c046184f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Sriram\.gradle\caches\transforms-3\eab0c2181a799b1ab26cf14e7d4d3da9\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Sriram\.gradle\caches\transforms-3\eab0c2181a799b1ab26cf14e7d4d3da9\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Sriram\.gradle\caches\transforms-3\6f6664ef7d9272f9ecff2c30e1249d51\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Sriram\.gradle\caches\transforms-3\6f6664ef7d9272f9ecff2c30e1249d51\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Sriram\.gradle\caches\transforms-3\0d2c5eac3751462b720a4fdec745a5b2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
@@ -208,6 +237,16 @@ MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Sriram\.gradle\caches\tran
 		INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
 		INJECTED from C:\Users\Sriram\Documents\Codex\2026-04-21-project-name-lecturequizconverter-goal-build-an\app\src\main\AndroidManifest.xml
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Sriram\.gradle\caches\transforms-3\d52a0011ac81b839fda42aacd5a9d512\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
 activity#androidx.compose.ui.tooling.PreviewActivity
 ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\Sriram\.gradle\caches\transforms-3\6b275c7f0c0bf46ca92004dbee158335\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
 	android:exported

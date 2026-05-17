@@ -10,5 +10,5 @@ public final class BuildConfig {
   public static final int VERSION_CODE = 1;
   public static final String VERSION_NAME = "1.0";
   // Field from default config.
-  public static final String GEMINI_API_KEY = "AIzaSyALgRPXNTyjbZHGFY9NVN7K1VhpWTsjzXw";
+  public static final String GEMINI_API_KEY = "AIzaSyCqULgFazIlYoOhQl8Aj7s-97vaf5ZlG2A";
 }

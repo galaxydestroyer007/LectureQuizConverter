@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.lecturequizconverter.app-mergeDebugResources-43:/values-my/values-my.xml",
+            "outputFile": "com.example.lecturequizconverter.app-mergeDebugResources-52:/values-my/values-my.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Sriram\\.gradle\\caches\\transforms-3\\280b89a4d64ffddfbc411cbb93ddc07e\\transformed\\material3-1.1.2\\res\\values-my\\values-my.xml",

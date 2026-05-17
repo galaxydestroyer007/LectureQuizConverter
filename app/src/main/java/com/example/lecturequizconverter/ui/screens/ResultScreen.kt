@@ -3,49 +3,36 @@ package com.example.lecturequizconverter.ui.screens
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateMapOf
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.lecturequizconverter.data.QuizQuestion
+import com.example.lecturequizconverter.data.LectureQuizResult
 import com.example.lecturequizconverter.viewmodel.LectureQuizUiState
-import com.example.lecturequizconverter.viewmodel.LectureQuizViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ResultScreen(
-    lectureText: String,
-    apiKey: String,
+    uiState: LectureQuizUiState,
     onBack: () -> Unit,
-    viewModel: LectureQuizViewModel = viewModel(
-        factory = LectureQuizViewModel.Factory(lectureText, apiKey)
-    )
+    onRetry: () -> Unit,
+    onStartQuiz: () -> Unit
 ) {
-    val uiState by viewModel.uiState.collectAsState()
-
     Scaffold(
         topBar = {
             TopAppBar(
@@ -62,18 +49,17 @@ fun ResultScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(padding)
-                .padding(16.dp)
         ) {
-            when (val state = uiState) {
+            when (uiState) {
+                LectureQuizUiState.Idle -> EmptyResultContent("No generated result yet.")
                 LectureQuizUiState.Loading -> LoadingContent()
                 is LectureQuizUiState.Error -> ErrorContent(
-                    message = state.message,
-                    onRetry = viewModel::generate
+                    message = uiState.message,
+                    onRetry = onRetry
                 )
                 is LectureQuizUiState.Success -> ResultContent(
-                    summary = state.result.summary,
-                    keyPoints = state.result.keyPoints,
-                    quiz = state.result.quiz
+                    result = uiState.result,
+                    onStartQuiz = onStartQuiz
                 )
             }
         }
@@ -101,7 +87,9 @@ private fun ErrorContent(
     onRetry: () -> Unit
 ) {
     Column(
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
@@ -120,35 +108,55 @@ private fun ErrorContent(
 }
 
 @Composable
-private fun ResultContent(
-    summary: List<String>,
-    keyPoints: List<String>,
-    quiz: List<QuizQuestion>
-) {
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState()),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+private fun EmptyResultContent(message: String) {
+    Box(
+        modifier = Modifier.fillMaxSize(),
+        contentAlignment = Alignment.Center
     ) {
-        TextListCard(title = "Summary", items = summary)
-        TextListCard(title = "Key Points", items = keyPoints)
-        QuizCard(quiz = quiz)
+        Text(message)
     }
 }
 
 @Composable
-private fun TextListCard(
-    title: String,
-    items: List<String>
+private fun ResultContent(
+    result: LectureQuizResult,
+    onStartQuiz: () -> Unit
 ) {
-    SectionCard(title = title) {
-        if (items.isEmpty()) {
-            Text("No content found for this section.")
-        } else {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                items.forEach { item ->
-                    Text(text = "- $item")
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        item {
+            SectionCard(title = "Summary") {
+                TextBulletList(result.summary)
+            }
+        }
+        item {
+            SectionCard(title = "Key Points") {
+                TextBulletList(result.keyPoints)
+            }
+        }
+        item {
+            SectionCard(title = "Quiz") {
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    if (result.quiz.isEmpty()) {
+                        Text("No quiz questions found.")
+                    } else {
+                        Text("Ready to answer ${result.quiz.size} questions interactively.")
+                        result.quiz.forEachIndexed { index, question ->
+                            Text(
+                                text = "${index + 1}. ${question.question}",
+                                fontWeight = FontWeight.Medium
+                            )
+                        }
+                        Button(
+                            modifier = Modifier.fillMaxWidth(),
+                            onClick = onStartQuiz
+                        ) {
+                            Text("Start Quiz")
+                        }
+                    }
                 }
             }
         }
@@ -156,47 +164,13 @@ private fun TextListCard(
 }
 
 @Composable
-private fun QuizCard(quiz: List<QuizQuestion>) {
-    val visibleAnswers = remember { mutableStateMapOf<Int, Boolean>() }
-
-    SectionCard(title = "Quiz") {
-        if (quiz.isEmpty()) {
-            Text("No quiz questions found.")
-        } else {
-            Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                quiz.forEachIndexed { index, question ->
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Text(
-                            text = "${index + 1}. ${question.question}",
-                            fontWeight = FontWeight.SemiBold
-                        )
-                        question.options.forEach { option ->
-                            Text(text = option)
-                        }
-
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            OutlinedButton(
-                                onClick = {
-                                    visibleAnswers[index] = !(visibleAnswers[index] ?: false)
-                                }
-                            ) {
-                                Text(if (visibleAnswers[index] == true) "Hide Answer" else "Show Answer")
-                            }
-
-                            if (visibleAnswers[index] == true) {
-                                Text(
-                                    text = "Answer: ${question.answer}",
-                                    color = MaterialTheme.colorScheme.secondary,
-                                    fontWeight = FontWeight.Medium
-                                )
-                            }
-                        }
-                    }
-                }
+private fun TextBulletList(items: List<String>) {
+    if (items.isEmpty()) {
+        Text("No content found for this section.")
+    } else {
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            items.forEach { item ->
+                Text(text = "- $item")
             }
         }
     }
